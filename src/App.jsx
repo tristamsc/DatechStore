@@ -4,7 +4,7 @@ import { Route, Router, Routes } from 'react-router-dom'
 import {Home}  from './pages/home/Home'
 import { Cart } from './pages/cart/Cart'
 import { Login } from './pages/login/Login'
-import { Products } from './pages/products/products'
+import { Products } from './pages/products/Products'
 import {ContactForm} from './pages/contact/ContactForm'
 
 function App() {
